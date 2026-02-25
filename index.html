@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body style="background-color: aliceblue">
+    <header
+      style="display: flex; align-items: center; justify-content: space-between"
+    >
+      <h1>Anime</h1>
+      <div class="search" style="display: flex; gap: 30px">
+        <input
+          type="text"
+          placeholder="Search anime"
+          style="width: 500px; height: 40px; border-radius: 10px"
+        />
+        <button>Search</button>
+
+        <select style="width: 70px; border: none; border-radius: 10px">
+          <option value="">Fantasy</option>
+          <option value="">Sport</option>
+          <option value="">Romance</option>
+          <option value="">Harem</option>
+        </select>
+        <button style="width: 70px; border: none; border-radius: 10px">
+          Favorites
+        </button>
+      </div>
+    </header>
+    <section
+      style="display: flex; justify-content: center; align-items: center"
+    >
+      <div
+        class="animes"
+        style="
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          align-items: center;
+          justify-content: center;
+        "
+      >
+        <div class="anime">
+          <img src="" />
+          <p>name</p>
+        </div>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
